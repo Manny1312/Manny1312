@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Manasvini Punuru 👋
 
-<!--
-**Manny1312/Manny1312** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+First-year B.Tech student at Newton School of Technology. I enjoy solving problems with Python and exploring the mathematics behind algorithms.
 
-Here are some ideas to get you started:
+## Portfolio & links
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌐 [My portfolio](https://hark.com/site/3ecc9cce-7832-4b04-bf1d-a977dcadfb28?hark_region=us)
+- 📄 [My résumé (PDF)](https://manasvini-punuru.localmotor64.chatgpt.site/resume.pdf)
+- 💻 [Codeforces — Manny1312](https://codeforces.com/profile/Manny1312)
+
+## What I'm learning
+
+- Competitive programming and problem-solving in Python
+- Git, GitHub, testing and open-source workflows
+- Web fundamentals (HTML and CSS)
+
+## Projects
+
+- [Exercism Go](https://github.com/Manny1312/exercism-go) — coursework contributions involving documentation, testing and debugging.
+- [Digital Detective](https://github.com/Manny1312/digital-detective-8050) — exploring computer systems, Git and the command line.
+
+Always curious, always learning. 🌱
